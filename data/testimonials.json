@@ -1,0 +1,36 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Jennifer Walsh",
+      "role": "Блогер о путешествиях",
+      "content": "FrostrumVyrk сделал мою европейскую поездку беспроблемной. Сравнение цен и прозрачный процесс бронирования сэкономили мне сотни долларов. Настоятельно рекомендую!",
+      "rating": 5,
+      "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Jennifer"
+    },
+    {
+      "id": 2,
+      "name": "David Chen",
+      "role": "Бизнес-путешественник",
+      "content": "Я летаю как минимум два раза в месяц по работе. Интуитивный интерфейс FrostrumVyrk и отличное обслуживание клиентов сделали мою жизнь намного проще.",
+      "rating": 5,
+      "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=David"
+    },
+    {
+      "id": 3,
+      "name": "Maria Rodriguez",
+      "role": "Искатель приключений",
+      "content": "Команда поддержки клиентов вышла далеко за рамки обычного, когда мой рейс был задержан. Эта платформа действительно заботится о своих клиентах.",
+      "rating": 5,
+      "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Maria"
+    },
+    {
+      "id": 4,
+      "name": "Thomas Anderson",
+      "role": "Семейный путешественник",
+      "content": "Путешествовать с детьми раньше было стрессом. Благодаря семейным функциям FrostrumVyrk и фантастическим предложениям мы стали частыми путешественниками.",
+      "rating": 5,
+      "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Thomas"
+    }
+  ]
+}

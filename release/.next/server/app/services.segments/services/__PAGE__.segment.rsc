@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[61849,["/_next/static/chunks/e2506c06cbed7531.js","/_next/static/chunks/07f5baf42e75d70b.js","/_next/static/chunks/cf59bd4d0f41f606.js"],"ServicesSection"]
+3:I[76841,["/_next/static/chunks/e2506c06cbed7531.js","/_next/static/chunks/07f5baf42e75d70b.js","/_next/static/chunks/cf59bd4d0f41f606.js"],"Footer"]
+4:I[89836,["/_next/static/chunks/3337476739009024.js","/_next/static/chunks/796e7f5bb07ad38d.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+:HL["/images/destinations-dubai.jpg","image"]
+0:{"buildId":"xe3PzUZceB-L5TFTuow3G","rsc":["$","$1","c",{"children":[["$","main",null,{"children":[["$","section",null,{"className":"relative min-h-[60vh] flex items-center bg-stone-950","children":[["$","div",null,{"className":"absolute inset-0","children":["$","img",null,{"src":"/images/destinations-dubai.jpg","alt":"Services","className":"w-full h-full object-cover opacity-20"}]}],["$","div",null,{"className":"relative z-10 max-w-7xl mx-auto px-6 py-32","children":[["$","p",null,{"className":"text-sm uppercase tracking-[0.3em] text-stone-400 mb-6","children":"What We Offer"}],["$","h1",null,{"className":"text-7xl md:text-9xl font-serif italic text-white mb-8","children":"Our Services"}],["$","p",null,{"className":"text-xl text-stone-300 max-w-2xl leading-relaxed","children":"Utover flybestillinger tilbyr vi en komplett pakke med reisetjenester designet for å gjøre reisen din sømløs fra start til slutt."}]]}]]}],["$","$L2",null,{}],["$","$L3",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/cf59bd4d0f41f606.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
+6:null
